@@ -1,15 +1,17 @@
 {
-  "name": "q_80",
+  "name": "community-elderly-platform",
   "version": "1.0.0",
+  "description": "社区养老协作平台 - 活动报名系统",
   "private": true,
   "workspaces": [
-    "apps/*"
+    "backend",
+    "frontend"
   ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "build:frontend": "npm --workspace frontend run build",
+    "start:backend": "npm --workspace backend run start",
+    "install:all": "npm install && npm --workspace backend install && npm --workspace frontend install"
+  }
 }
